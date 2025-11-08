@@ -1,0 +1,191 @@
+    .container{
+        display: grid;
+        grid-template-columns: repeat(3, 100px);
+        align-content: center;
+        justify-content: center;
+        row-gap: 80px;
+        column-gap: 180px;
+
+        height: 600px;
+        width: 900px;
+        border: 1px solid black;
+        border-radius: 15px;
+        box-sizing: border-box;
+        padding: 80px;
+
+
+        background-color: lightskyblue;
+    }
+
+    .itens{
+        height: 100px;
+        width: 150px;
+        border-radius: 15px;
+        border: 1px solid black;
+
+        background-color: lightcoral;
+    }
+
+    .quadradomaster{
+        display: grid;
+        grid-template-columns: repeat(1, 100px);
+        align-content: center;
+        justify-content: start;
+        gap: 50px;
+
+        height: 600px;
+        width: 900px;
+        border: 1px solid black;
+        border-radius: 15px;
+        box-sizing: border-box;
+        padding: 80px;
+
+        background-color: lightcyan;
+    }
+
+    .quadradosmister{
+        height: 100px;
+        width: 700px;
+        border: 1px solid black;
+        border-radius: 15px;
+
+        background-color: lightseagreen;
+    }
+
+    .bigbigbox{
+        display: grid;
+        grid-template-columns: repeat(3, 100px);
+        grid-template-rows: repeat(3, 100px);
+        justify-content: space-around;
+        align-content:center;
+        gap: 80px;
+        
+        height: 600px;
+        width: 900px;
+        border: 1px solid black;
+        border-radius: 15px;
+        box-sizing: border-box;
+
+        background-color: lightsteelblue;
+    }
+
+    .smalllittlebox{
+        height: 500px;
+        width: 100px;
+        border: 1px solid black;
+        border-radius: 15px;
+
+        background-color: lightcoral;
+    }
+
+    .thebox{
+        display: grid;
+        justify-content: start;
+        align-content: center;
+        grid-template-columns: 300px 200px 200px 250px;
+        grid-template-rows: 100px 100px 100px 100px 100px;
+        
+
+        height: 600px;
+        width: 1000px;
+        border: 1px solid black;
+        border-radius: 15px;
+        box-sizing: border-box;
+        background-color: lightpink;
+        padding: 25px;
+    }
+
+    .leftbox{
+        grid-row: 2 / 5 ;
+        row-gap: 20px;
+        
+        height: 100%;
+        width: 100%;
+        border: 2px solid black;
+        border-radius: 15px;
+        box-sizing: border-box;
+        padding: 25px;
+
+        background-color: lightcoral;
+    }
+
+    .rightbox1{
+        grid-area: 2 / 3  / 3/5;
+        border: 2px solid black;
+        border-radius: 15px;
+
+        background-color: lightcoral;
+
+    }
+     .rightbox2{
+        grid-area:  4/3 / 5/5;
+        border: 2px solid black;
+        border-radius: 15px;
+
+        background-color: lightcoral;
+    }
+
+    .bigbox{
+        display: grid;
+        justify-content: start;
+        align-content: center;
+        grid-template-columns: 58.75px 58.75px 117.5px 117.5px 117.5px 117.5px 117.5px 117.5px 58.75px 58.75px;
+        grid-template-rows: 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px ;
+        
+
+        height: 600px;
+        width: 1000px;
+        border: 1px solid black;
+        border-radius: 15px;
+        box-sizing: border-box;
+        background-color: lightslategrey;
+        padding: 25px;
+    }
+
+    .littlebox1{
+        grid-area: 4/1 / 8/3 ;
+
+        border: 1px solid black;
+        border-radius: 20px;
+        background-color: lightgreen;
+    }
+
+    .medbox{
+        grid-area: 9/3 / 11/10 ;
+
+        border: 1px solid black;
+        border-radius: 20px;
+        background-color: lightgreen;
+    }
+
+    .medbox1{
+        grid-area: 2/4 / 4/10;
+
+        border: 1px solid black;
+        border-radius: 20px;
+        background-color: lightgreen;
+    }
+
+    .littlebox2{
+        grid-area: 5/4 / 7/5;
+
+        border: 1px solid black;
+        border-radius: 20px;
+        background-color: lightgreen;
+    }
+
+        .littlebox3{
+        grid-area: 5/6 / 7/7;
+
+        border: 1px solid black;
+        border-radius: 20px;
+        background-color: lightgreen;
+    }
+        .littlebox4{
+        grid-area: 5/8 / 7/9;
+
+        border: 1px solid black;
+        border-radius: 20px;
+        background-color: lightgreen;
+    }
+
